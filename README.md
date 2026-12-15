@@ -1,10 +1,10 @@
 # BEM VINDO AO ANYKNOWS!
+**APENAS COMPATÍVEL COM WINDOWS! *por enquanto...***
 
-Boas vindas ao ANYKNOWWWWWWWWW
 
-an error has ocurred!
-panic!
-
+### Dependências para rodar o jogo:
+1. python instalado (caso não tenha baixe aqui: https://www.python.org/downloads/)
+2. py -m pip install rich (o comando precisa ser lançado no terminal do computador)
 
 
 
